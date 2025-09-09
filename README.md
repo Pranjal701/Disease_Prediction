@@ -57,7 +57,3 @@ pip install flask pandas scikit-learn
 python app.py
 Visit http://127.0.0.1:5000/ to use the application.
 
-
-If you want, I can also **add badges, screenshots, and a nicer “Getting Started” section** to make this README look professional for GitHub.  
-
-Do you want me to do that?
